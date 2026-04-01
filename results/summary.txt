@@ -1,0 +1,23 @@
+============================================================
+EXPERIMENT SUMMARY
+============================================================
+
+Config:
+  Functions: ['sin', 'cos', 'quadratic']
+  Energy modes: ['baseline', 'smooth', 'physics', 'curvature']
+  Epochs: 50
+  Device: cpu
+
+Results:
+  cos          / baseline    : MSE=2.956046
+  cos          / curvature   : MSE=1.062850
+  cos          / physics     : MSE=2.132488
+  cos          / smooth      : MSE=1.036331
+  quadratic    / baseline    : MSE=4.907954
+  quadratic    / curvature   : MSE=3.839989
+  quadratic    / physics     : MSE=5.262640
+  quadratic    / smooth      : MSE=1.050956
+  sin          / baseline    : MSE=2.416160
+  sin          / curvature   : MSE=2.294233
+  sin          / physics     : MSE=2.308279
+  sin          / smooth      : MSE=2.262983

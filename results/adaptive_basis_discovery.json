@@ -1,0 +1,139 @@
+{
+  "quadratic": {
+    "AllBasis": {
+      "samples": 3,
+      "mse": 0.0470966212451458
+    },
+    "LearnedBasis": {
+      "samples": 3,
+      "mse": 0.005487105809152126
+    },
+    "features": {
+      "periodicity": 0,
+      "monotonicity": -1.0,
+      "symmetry": 0,
+      "curvature": 0.007458686828613281,
+      "high_frequency": 0.02148549072444439,
+      "rate_consistency": 0.9649125337600708
+    }
+  },
+  "sine": {
+    "AllBasis": {
+      "samples": 3,
+      "mse": 0.011344792321324348
+    },
+    "LearnedBasis": {
+      "samples": 3,
+      "mse": 0.00468570226803422
+    },
+    "features": {
+      "periodicity": 0,
+      "monotonicity": 1.0,
+      "symmetry": 0,
+      "curvature": 0.013624072074890137,
+      "high_frequency": 0.028312362730503082,
+      "rate_consistency": 0.9537619948387146
+    }
+  },
+  "sigmoid": {
+    "AllBasis": {
+      "samples": 3,
+      "mse": 0.028200197964906693
+    },
+    "LearnedBasis": {
+      "samples": 3,
+      "mse": 0.021762648597359657
+    },
+    "features": {
+      "periodicity": 0,
+      "monotonicity": 1.0,
+      "symmetry": 0,
+      "curvature": 0.0005692243576049805,
+      "high_frequency": 0.1017683669924736,
+      "rate_consistency": 0.8336212635040283
+    }
+  },
+  "gaussian": {
+    "AllBasis": {
+      "samples": 3,
+      "mse": 0.00823072250932455
+    },
+    "LearnedBasis": {
+      "samples": 3,
+      "mse": 0.016392841935157776
+    },
+    "features": {
+      "periodicity": 0,
+      "monotonicity": 1.0,
+      "symmetry": 0,
+      "curvature": 0.003287672996520996,
+      "high_frequency": 0.15752457082271576,
+      "rate_consistency": 0.7420512437820435
+    }
+  },
+  "cosine+trend": {
+    "AllBasis": {
+      "samples": 3,
+      "mse": 0.04050467163324356
+    },
+    "LearnedBasis": {
+      "samples": 15,
+      "mse": 0.012565335258841515
+    },
+    "features": {
+      "periodicity": 0,
+      "monotonicity": -1.0,
+      "symmetry": 0,
+      "curvature": 0.03545564413070679,
+      "high_frequency": 0.9173256158828735,
+      "rate_consistency": 0.0
+    }
+  },
+  "damped sine": {
+    "AllBasis": {
+      "samples": null,
+      "mse": null
+    },
+    "LearnedBasis": {
+      "samples": null,
+      "mse": null
+    },
+    "features": null
+  },
+  "logistic": {
+    "AllBasis": {
+      "samples": 3,
+      "mse": 0.038777370005846024
+    },
+    "LearnedBasis": {
+      "samples": 3,
+      "mse": 0.031865157186985016
+    },
+    "features": {
+      "periodicity": 0,
+      "monotonicity": 1.0,
+      "symmetry": 0,
+      "curvature": 0.00030350685119628906,
+      "high_frequency": 0.12315695732831955,
+      "rate_consistency": 0.7985454201698303
+    }
+  },
+  "noisy sine": {
+    "AllBasis": {
+      "samples": 5,
+      "mse": 0.014968065544962883
+    },
+    "LearnedBasis": {
+      "samples": 5,
+      "mse": 0.0035333477426320314
+    },
+    "features": {
+      "periodicity": 0.4116545021533966,
+      "monotonicity": 1.0,
+      "symmetry": -1.0,
+      "curvature": 0.21607361733913422,
+      "high_frequency": 0.809302031993866,
+      "rate_consistency": 0.0
+    }
+  }
+}

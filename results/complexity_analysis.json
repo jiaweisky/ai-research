@@ -1,0 +1,464 @@
+{
+  "sine": {
+    "total_points": 80,
+    "converged": false,
+    "convergence_point": null,
+    "learning_curve": [
+      {
+        "train_size": 3,
+        "extrapolation_mse_mean": 0.2931572198867798,
+        "extrapolation_mse_std": 0.10895721796551437
+      },
+      {
+        "train_size": 4,
+        "extrapolation_mse_mean": 0.2118472158908844,
+        "extrapolation_mse_std": 0.06248328963666414
+      },
+      {
+        "train_size": 5,
+        "extrapolation_mse_mean": 0.23554502427577972,
+        "extrapolation_mse_std": 0.011336897607355383
+      },
+      {
+        "train_size": 6,
+        "extrapolation_mse_mean": 0.08870137234528859,
+        "extrapolation_mse_std": 0.032796326610719774
+      },
+      {
+        "train_size": 8,
+        "extrapolation_mse_mean": 0.09350384771823883,
+        "extrapolation_mse_std": 0.015111477715146671
+      },
+      {
+        "train_size": 10,
+        "extrapolation_mse_mean": 0.24534780780474344,
+        "extrapolation_mse_std": 0.014185860780335659
+      },
+      {
+        "train_size": 12,
+        "extrapolation_mse_mean": 0.5045337378978729,
+        "extrapolation_mse_std": 0.02381020352733037
+      },
+      {
+        "train_size": 15,
+        "extrapolation_mse_mean": 0.9953233202298483,
+        "extrapolation_mse_std": 0.022496290693517055
+      },
+      {
+        "train_size": 20,
+        "extrapolation_mse_mean": 1.0108976761500041,
+        "extrapolation_mse_std": 0.03040941051975962
+      },
+      {
+        "train_size": 25,
+        "extrapolation_mse_mean": 0.23200728992621103,
+        "extrapolation_mse_std": 0.03118312485668217
+      },
+      {
+        "train_size": 30,
+        "extrapolation_mse_mean": 0.2254537989695867,
+        "extrapolation_mse_std": 0.03534820357937995
+      },
+      {
+        "train_size": 40,
+        "extrapolation_mse_mean": 1.822391152381897,
+        "extrapolation_mse_std": 0.35715245885845215
+      },
+      {
+        "train_size": 50,
+        "extrapolation_mse_mean": 0.3545209566752116,
+        "extrapolation_mse_std": 0.1587032389605274
+      },
+      {
+        "train_size": 60,
+        "extrapolation_mse_mean": 0.7188471555709839,
+        "extrapolation_mse_std": 0.4389161697314114
+      }
+    ]
+  },
+  "polynomial": {
+    "total_points": 80,
+    "converged": false,
+    "convergence_point": null,
+    "learning_curve": [
+      {
+        "train_size": 3,
+        "extrapolation_mse_mean": 0.7963545719782511,
+        "extrapolation_mse_std": 0.0323187901359161
+      },
+      {
+        "train_size": 4,
+        "extrapolation_mse_mean": 0.6816113392512003,
+        "extrapolation_mse_std": 0.044725111711514595
+      },
+      {
+        "train_size": 5,
+        "extrapolation_mse_mean": 0.5106315016746521,
+        "extrapolation_mse_std": 0.08630890969877464
+      },
+      {
+        "train_size": 6,
+        "extrapolation_mse_mean": 0.527105708916982,
+        "extrapolation_mse_std": 0.11280834465815184
+      },
+      {
+        "train_size": 8,
+        "extrapolation_mse_mean": 0.6541049182415009,
+        "extrapolation_mse_std": 0.18933005526459867
+      },
+      {
+        "train_size": 10,
+        "extrapolation_mse_mean": 0.4644039074579875,
+        "extrapolation_mse_std": 0.02756878687155576
+      },
+      {
+        "train_size": 12,
+        "extrapolation_mse_mean": 0.4048216640949249,
+        "extrapolation_mse_std": 0.04291315871388948
+      },
+      {
+        "train_size": 15,
+        "extrapolation_mse_mean": 0.2380018432935079,
+        "extrapolation_mse_std": 0.022848955095375184
+      },
+      {
+        "train_size": 20,
+        "extrapolation_mse_mean": 0.07495919366677602,
+        "extrapolation_mse_std": 0.024416625782234254
+      },
+      {
+        "train_size": 25,
+        "extrapolation_mse_mean": 0.17481324883798757,
+        "extrapolation_mse_std": 0.11504408819939832
+      },
+      {
+        "train_size": 30,
+        "extrapolation_mse_mean": 0.058430248871445656,
+        "extrapolation_mse_std": 0.03405469463075934
+      },
+      {
+        "train_size": 40,
+        "extrapolation_mse_mean": 0.06079372515281042,
+        "extrapolation_mse_std": 0.026571157480281184
+      },
+      {
+        "train_size": 50,
+        "extrapolation_mse_mean": 0.12175572911898296,
+        "extrapolation_mse_std": 0.10702498298631676
+      },
+      {
+        "train_size": 60,
+        "extrapolation_mse_mean": 0.03082394413650036,
+        "extrapolation_mse_std": 0.012616259576151074
+      }
+    ]
+  },
+  "exponential": {
+    "total_points": 80,
+    "converged": false,
+    "convergence_point": null,
+    "learning_curve": [
+      {
+        "train_size": 3,
+        "extrapolation_mse_mean": 0.06872865681846936,
+        "extrapolation_mse_std": 0.029733257691750684
+      },
+      {
+        "train_size": 4,
+        "extrapolation_mse_mean": 0.06198989599943161,
+        "extrapolation_mse_std": 0.012062524133433002
+      },
+      {
+        "train_size": 5,
+        "extrapolation_mse_mean": 0.06124824285507202,
+        "extrapolation_mse_std": 0.0056081594035057155
+      },
+      {
+        "train_size": 6,
+        "extrapolation_mse_mean": 0.06872027864058812,
+        "extrapolation_mse_std": 0.003899021934765917
+      },
+      {
+        "train_size": 8,
+        "extrapolation_mse_mean": 0.05415760725736618,
+        "extrapolation_mse_std": 0.011658743555410057
+      },
+      {
+        "train_size": 10,
+        "extrapolation_mse_mean": 0.055466923862695694,
+        "extrapolation_mse_std": 0.02363054836042771
+      },
+      {
+        "train_size": 12,
+        "extrapolation_mse_mean": 0.060802750289440155,
+        "extrapolation_mse_std": 0.015368345408977054
+      },
+      {
+        "train_size": 15,
+        "extrapolation_mse_mean": 0.08279550820589066,
+        "extrapolation_mse_std": 0.027907667075003244
+      },
+      {
+        "train_size": 20,
+        "extrapolation_mse_mean": 0.09480298062165578,
+        "extrapolation_mse_std": 0.02318624407770345
+      },
+      {
+        "train_size": 25,
+        "extrapolation_mse_mean": 0.08890607456366222,
+        "extrapolation_mse_std": 0.032543277628361934
+      },
+      {
+        "train_size": 30,
+        "extrapolation_mse_mean": 0.09721522778272629,
+        "extrapolation_mse_std": 0.08610383547994181
+      },
+      {
+        "train_size": 40,
+        "extrapolation_mse_mean": 0.11939890931049983,
+        "extrapolation_mse_std": 0.015847874697357475
+      },
+      {
+        "train_size": 50,
+        "extrapolation_mse_mean": 0.10850410908460617,
+        "extrapolation_mse_std": 0.025202946161164093
+      },
+      {
+        "train_size": 60,
+        "extrapolation_mse_mean": 0.2133267323176066,
+        "extrapolation_mse_std": 0.00708464836167551
+      }
+    ]
+  },
+  "sigmoid": {
+    "total_points": 80,
+    "converged": false,
+    "convergence_point": null,
+    "learning_curve": [
+      {
+        "train_size": 3,
+        "extrapolation_mse_mean": 0.05348844391604265,
+        "extrapolation_mse_std": 0.018950906169907772
+      },
+      {
+        "train_size": 4,
+        "extrapolation_mse_mean": 0.056196307142575584,
+        "extrapolation_mse_std": 0.01850047630339914
+      },
+      {
+        "train_size": 5,
+        "extrapolation_mse_mean": 0.047687988728284836,
+        "extrapolation_mse_std": 0.011087044856082242
+      },
+      {
+        "train_size": 6,
+        "extrapolation_mse_mean": 0.0582279364267985,
+        "extrapolation_mse_std": 0.005877520934132454
+      },
+      {
+        "train_size": 8,
+        "extrapolation_mse_mean": 0.0697116106748581,
+        "extrapolation_mse_std": 0.01611620939031153
+      },
+      {
+        "train_size": 10,
+        "extrapolation_mse_mean": 0.07343646635611852,
+        "extrapolation_mse_std": 0.01224937207358503
+      },
+      {
+        "train_size": 12,
+        "extrapolation_mse_mean": 0.06862541039784749,
+        "extrapolation_mse_std": 0.006160398730108534
+      },
+      {
+        "train_size": 15,
+        "extrapolation_mse_mean": 0.060751249392827354,
+        "extrapolation_mse_std": 0.002038159391299077
+      },
+      {
+        "train_size": 20,
+        "extrapolation_mse_mean": 0.08341824511686961,
+        "extrapolation_mse_std": 0.010524037744697165
+      },
+      {
+        "train_size": 25,
+        "extrapolation_mse_mean": 0.14472551892201105,
+        "extrapolation_mse_std": 0.0316193909555581
+      },
+      {
+        "train_size": 30,
+        "extrapolation_mse_mean": 0.15345228960116705,
+        "extrapolation_mse_std": 0.03669252812917041
+      },
+      {
+        "train_size": 40,
+        "extrapolation_mse_mean": 0.2332042803366979,
+        "extrapolation_mse_std": 0.06443485954117462
+      },
+      {
+        "train_size": 50,
+        "extrapolation_mse_mean": 0.10246841857830684,
+        "extrapolation_mse_std": 0.01691228366136254
+      },
+      {
+        "train_size": 60,
+        "extrapolation_mse_mean": 0.08669304351011912,
+        "extrapolation_mse_std": 0.019828314162001547
+      }
+    ]
+  },
+  "combined": {
+    "total_points": 80,
+    "converged": false,
+    "convergence_point": null,
+    "learning_curve": [
+      {
+        "train_size": 3,
+        "extrapolation_mse_mean": 0.27245699365933734,
+        "extrapolation_mse_std": 0.01827849847531005
+      },
+      {
+        "train_size": 4,
+        "extrapolation_mse_mean": 0.16757693141698837,
+        "extrapolation_mse_std": 0.064430017981749
+      },
+      {
+        "train_size": 5,
+        "extrapolation_mse_mean": 0.08106005191802979,
+        "extrapolation_mse_std": 0.012500920719270165
+      },
+      {
+        "train_size": 6,
+        "extrapolation_mse_mean": 0.14822280903657278,
+        "extrapolation_mse_std": 0.01837324838532212
+      },
+      {
+        "train_size": 8,
+        "extrapolation_mse_mean": 0.07397432376941045,
+        "extrapolation_mse_std": 0.004030804761932349
+      },
+      {
+        "train_size": 10,
+        "extrapolation_mse_mean": 0.2739291290442149,
+        "extrapolation_mse_std": 0.017455891178910245
+      },
+      {
+        "train_size": 12,
+        "extrapolation_mse_mean": 0.5055338243643442,
+        "extrapolation_mse_std": 0.023370440658178372
+      },
+      {
+        "train_size": 15,
+        "extrapolation_mse_mean": 0.8896898627281189,
+        "extrapolation_mse_std": 0.004830159781383564
+      },
+      {
+        "train_size": 20,
+        "extrapolation_mse_mean": 1.3667774200439453,
+        "extrapolation_mse_std": 0.3329811993298895
+      },
+      {
+        "train_size": 25,
+        "extrapolation_mse_mean": 0.18415857354799905,
+        "extrapolation_mse_std": 0.09597624403034585
+      },
+      {
+        "train_size": 30,
+        "extrapolation_mse_mean": 0.2605200707912445,
+        "extrapolation_mse_std": 0.014766733472190057
+      },
+      {
+        "train_size": 40,
+        "extrapolation_mse_mean": 1.6305826405684154,
+        "extrapolation_mse_std": 1.1049516764274034
+      },
+      {
+        "train_size": 50,
+        "extrapolation_mse_mean": 0.1389635056257248,
+        "extrapolation_mse_std": 0.03453470728473673
+      },
+      {
+        "train_size": 60,
+        "extrapolation_mse_mean": 1.0086577435334523,
+        "extrapolation_mse_std": 0.38934708306765337
+      }
+    ]
+  },
+  "gaussian": {
+    "total_points": 80,
+    "converged": false,
+    "convergence_point": null,
+    "learning_curve": [
+      {
+        "train_size": 3,
+        "extrapolation_mse_mean": 0.05758751556277275,
+        "extrapolation_mse_std": 0.005580871869083222
+      },
+      {
+        "train_size": 4,
+        "extrapolation_mse_mean": 0.04884896924098333,
+        "extrapolation_mse_std": 0.009150786458437053
+      },
+      {
+        "train_size": 5,
+        "extrapolation_mse_mean": 0.04863378902276357,
+        "extrapolation_mse_std": 0.010566219983778434
+      },
+      {
+        "train_size": 6,
+        "extrapolation_mse_mean": 0.06429375956455867,
+        "extrapolation_mse_std": 0.013643216444645353
+      },
+      {
+        "train_size": 8,
+        "extrapolation_mse_mean": 0.056294276068607964,
+        "extrapolation_mse_std": 0.008397939873508368
+      },
+      {
+        "train_size": 10,
+        "extrapolation_mse_mean": 0.06848584115505219,
+        "extrapolation_mse_std": 0.014089191022637905
+      },
+      {
+        "train_size": 12,
+        "extrapolation_mse_mean": 0.07778266568978627,
+        "extrapolation_mse_std": 0.006581686523408391
+      },
+      {
+        "train_size": 15,
+        "extrapolation_mse_mean": 0.12602122873067856,
+        "extrapolation_mse_std": 0.01715336795763894
+      },
+      {
+        "train_size": 20,
+        "extrapolation_mse_mean": 0.40427568554878235,
+        "extrapolation_mse_std": 0.056533463658236506
+      },
+      {
+        "train_size": 25,
+        "extrapolation_mse_mean": 0.7889198660850525,
+        "extrapolation_mse_std": 0.09451102164362896
+      },
+      {
+        "train_size": 30,
+        "extrapolation_mse_mean": 0.8371555606524149,
+        "extrapolation_mse_std": 0.24556275780437314
+      },
+      {
+        "train_size": 40,
+        "extrapolation_mse_mean": 0.2166325201590856,
+        "extrapolation_mse_std": 0.029303443471750325
+      },
+      {
+        "train_size": 50,
+        "extrapolation_mse_mean": 1.0535207390785217,
+        "extrapolation_mse_std": 0.3714677486506664
+      },
+      {
+        "train_size": 60,
+        "extrapolation_mse_mean": 0.18156551321347555,
+        "extrapolation_mse_std": 0.03341135446866347
+      }
+    ]
+  }
+}

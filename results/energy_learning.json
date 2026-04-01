@@ -1,0 +1,212 @@
+{
+  "baseline": {
+    "quadratic": {
+      "samples": null,
+      "mse": null
+    },
+    "sigmoid": {
+      "samples": 3,
+      "mse": 0.03149905428290367
+    },
+    "sine": {
+      "samples": null,
+      "mse": null
+    },
+    "cubic": {
+      "samples": null,
+      "mse": null
+    },
+    "cosine+trend": {
+      "samples": null,
+      "mse": null
+    },
+    "gaussian": {
+      "samples": null,
+      "mse": null
+    },
+    "exponential": {
+      "samples": 3,
+      "mse": 0.02053363248705864
+    }
+  },
+  "smooth": {
+    "quadratic": {
+      "samples": null,
+      "mse": null
+    },
+    "sigmoid": {
+      "samples": 3,
+      "mse": 0.02501865290105343
+    },
+    "sine": {
+      "samples": null,
+      "mse": null
+    },
+    "cubic": {
+      "samples": 3,
+      "mse": 0.023911450058221817
+    },
+    "cosine+trend": {
+      "samples": null,
+      "mse": null
+    },
+    "gaussian": {
+      "samples": 3,
+      "mse": 0.04819212481379509
+    },
+    "exponential": {
+      "samples": 3,
+      "mse": 0.01899753510951996
+    }
+  },
+  "curvature": {
+    "quadratic": {
+      "samples": null,
+      "mse": null
+    },
+    "sigmoid": {
+      "samples": 3,
+      "mse": 0.03999248147010803
+    },
+    "sine": {
+      "samples": null,
+      "mse": null
+    },
+    "cubic": {
+      "samples": 5,
+      "mse": 0.04193031042814255
+    },
+    "cosine+trend": {
+      "samples": 20,
+      "mse": 0.03033462166786194
+    },
+    "gaussian": {
+      "samples": 5,
+      "mse": 0.0382000133395195
+    },
+    "exponential": {
+      "samples": 5,
+      "mse": 0.04869290813803673
+    }
+  },
+  "elastic": {
+    "quadratic": {
+      "samples": null,
+      "mse": null
+    },
+    "sigmoid": {
+      "samples": 3,
+      "mse": 0.018555378541350365
+    },
+    "sine": {
+      "samples": null,
+      "mse": null
+    },
+    "cubic": {
+      "samples": 8,
+      "mse": 0.018044672906398773
+    },
+    "cosine+trend": {
+      "samples": null,
+      "mse": null
+    },
+    "gaussian": {
+      "samples": null,
+      "mse": null
+    },
+    "exponential": {
+      "samples": 3,
+      "mse": 0.0345035046339035
+    }
+  },
+  "variational": {
+    "quadratic": {
+      "samples": null,
+      "mse": null
+    },
+    "sigmoid": {
+      "samples": 3,
+      "mse": 0.03695392236113548
+    },
+    "sine": {
+      "samples": null,
+      "mse": null
+    },
+    "cubic": {
+      "samples": 12,
+      "mse": 0.04108140617609024
+    },
+    "cosine+trend": {
+      "samples": 20,
+      "mse": 0.04913369566202164
+    },
+    "gaussian": {
+      "samples": 3,
+      "mse": 0.030813157558441162
+    },
+    "exponential": {
+      "samples": 3,
+      "mse": 0.03172128647565842
+    }
+  },
+  "periodic": {
+    "quadratic": {
+      "samples": null,
+      "mse": null
+    },
+    "sigmoid": {
+      "samples": 8,
+      "mse": 0.044105175882577896
+    },
+    "sine": {
+      "samples": null,
+      "mse": null
+    },
+    "cubic": {
+      "samples": 5,
+      "mse": 0.029755759984254837
+    },
+    "cosine+trend": {
+      "samples": 20,
+      "mse": 0.04109654575586319
+    },
+    "gaussian": {
+      "samples": 3,
+      "mse": 0.01124151423573494
+    },
+    "exponential": {
+      "samples": 3,
+      "mse": 0.042922813445329666
+    }
+  },
+  "adaptive": {
+    "quadratic": {
+      "samples": null,
+      "mse": null
+    },
+    "sigmoid": {
+      "samples": 3,
+      "mse": 0.021050218492746353
+    },
+    "sine": {
+      "samples": null,
+      "mse": null
+    },
+    "cubic": {
+      "samples": null,
+      "mse": null
+    },
+    "cosine+trend": {
+      "samples": 20,
+      "mse": 0.036607466638088226
+    },
+    "gaussian": {
+      "samples": null,
+      "mse": null
+    },
+    "exponential": {
+      "samples": 15,
+      "mse": 0.02116112783551216
+    }
+  }
+}

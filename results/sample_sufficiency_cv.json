@@ -1,0 +1,522 @@
+{
+  "quadratic": {
+    "function": "quadratic",
+    "total_points": 100,
+    "results": [
+      {
+        "n_samples": 2,
+        "correlation": 0.21745991706848145,
+        "normalized_mae": 0.12425335390590198,
+        "is_sufficient": false
+      },
+      {
+        "n_samples": 3,
+        "correlation": 0.8631339073181152,
+        "normalized_mae": 0.08701815480907894,
+        "is_sufficient": false
+      },
+      {
+        "n_samples": 4,
+        "correlation": -0.24332213401794434,
+        "normalized_mae": 0.19983533981490265,
+        "is_sufficient": false
+      },
+      {
+        "n_samples": 5,
+        "correlation": 0.4875631332397461,
+        "normalized_mae": 0.11007066603083587,
+        "is_sufficient": false
+      },
+      {
+        "n_samples": 6,
+        "correlation": 0.5010995268821716,
+        "normalized_mae": 0.14132287226379844,
+        "is_sufficient": false
+      },
+      {
+        "n_samples": 8,
+        "correlation": 0.3170505464076996,
+        "normalized_mae": 0.18575170509745198,
+        "is_sufficient": false
+      },
+      {
+        "n_samples": 10,
+        "correlation": 0.6248523592948914,
+        "normalized_mae": 0.14621002237148262,
+        "is_sufficient": false
+      },
+      {
+        "n_samples": 12,
+        "correlation": 0.7429776787757874,
+        "normalized_mae": 0.10491037957318543,
+        "is_sufficient": false
+      },
+      {
+        "n_samples": 15,
+        "correlation": 0.7317535877227783,
+        "normalized_mae": 0.12069355585074933,
+        "is_sufficient": false
+      },
+      {
+        "n_samples": 20,
+        "correlation": 0.797023594379425,
+        "normalized_mae": 0.1080107997055687,
+        "is_sufficient": false
+      },
+      {
+        "n_samples": 25,
+        "correlation": 0.9505043625831604,
+        "normalized_mae": 0.05739768403845441,
+        "is_sufficient": true
+      },
+      {
+        "n_samples": 30,
+        "correlation": 0.9570045471191406,
+        "normalized_mae": 0.06032912873464743,
+        "is_sufficient": true
+      },
+      {
+        "n_samples": 40,
+        "correlation": 0.9106936454772949,
+        "normalized_mae": 0.062260257968182575,
+        "is_sufficient": false
+      },
+      {
+        "n_samples": 50,
+        "correlation": 0.9906705021858215,
+        "normalized_mae": 0.02582527823480564,
+        "is_sufficient": true
+      },
+      {
+        "n_samples": 60,
+        "correlation": 0.9831423759460449,
+        "normalized_mae": 0.03375208361821957,
+        "is_sufficient": true
+      },
+      {
+        "n_samples": 80,
+        "correlation": 0.9962954521179199,
+        "normalized_mae": 0.018966505823661425,
+        "is_sufficient": true
+      }
+    ],
+    "min_sufficient_samples": 25,
+    "max_correlation": 0.9962954521179199
+  },
+  "sigmoid": {
+    "function": "sigmoid",
+    "total_points": 100,
+    "results": [
+      {
+        "n_samples": 2,
+        "correlation": -0.09628742188215256,
+        "normalized_mae": 0.1388573637505278,
+        "is_sufficient": false
+      },
+      {
+        "n_samples": 3,
+        "correlation": 0.8651811480522156,
+        "normalized_mae": 0.13034155861991087,
+        "is_sufficient": false
+      },
+      {
+        "n_samples": 4,
+        "correlation": 0.5890995264053345,
+        "normalized_mae": 0.23700117900353937,
+        "is_sufficient": false
+      },
+      {
+        "n_samples": 5,
+        "correlation": 0.6228663325309753,
+        "normalized_mae": 0.14859999607766494,
+        "is_sufficient": false
+      },
+      {
+        "n_samples": 6,
+        "correlation": 0.6030492186546326,
+        "normalized_mae": 0.2310488321740453,
+        "is_sufficient": false
+      },
+      {
+        "n_samples": 8,
+        "correlation": 0.6385664939880371,
+        "normalized_mae": 0.2588743830540568,
+        "is_sufficient": false
+      },
+      {
+        "n_samples": 10,
+        "correlation": 0.9163711667060852,
+        "normalized_mae": 0.11057142914473332,
+        "is_sufficient": false
+      },
+      {
+        "n_samples": 12,
+        "correlation": 0.8503251075744629,
+        "normalized_mae": 0.19510113780904695,
+        "is_sufficient": false
+      },
+      {
+        "n_samples": 15,
+        "correlation": 0.9740757942199707,
+        "normalized_mae": 0.06405255675620822,
+        "is_sufficient": true
+      },
+      {
+        "n_samples": 20,
+        "correlation": 0.9788426756858826,
+        "normalized_mae": 0.049739212975614705,
+        "is_sufficient": true
+      },
+      {
+        "n_samples": 25,
+        "correlation": 0.9826120734214783,
+        "normalized_mae": 0.0450666918841815,
+        "is_sufficient": true
+      },
+      {
+        "n_samples": 30,
+        "correlation": 0.990666389465332,
+        "normalized_mae": 0.03363076807259801,
+        "is_sufficient": true
+      },
+      {
+        "n_samples": 40,
+        "correlation": 0.9914893507957458,
+        "normalized_mae": 0.028795022729591224,
+        "is_sufficient": true
+      },
+      {
+        "n_samples": 50,
+        "correlation": 0.995286762714386,
+        "normalized_mae": 0.02511782882416923,
+        "is_sufficient": true
+      },
+      {
+        "n_samples": 60,
+        "correlation": 0.9968225359916687,
+        "normalized_mae": 0.0187133739482872,
+        "is_sufficient": true
+      },
+      {
+        "n_samples": 80,
+        "correlation": 0.9978492856025696,
+        "normalized_mae": 0.014852086266230538,
+        "is_sufficient": true
+      }
+    ],
+    "min_sufficient_samples": 15,
+    "max_correlation": 0.9978492856025696
+  },
+  "sine": {
+    "function": "sine",
+    "total_points": 100,
+    "results": [
+      {
+        "n_samples": 2,
+        "correlation": 0.21280135214328766,
+        "normalized_mae": 0.362432773937256,
+        "is_sufficient": false
+      },
+      {
+        "n_samples": 3,
+        "correlation": 0.2943030297756195,
+        "normalized_mae": 0.37825503522631565,
+        "is_sufficient": false
+      },
+      {
+        "n_samples": 4,
+        "correlation": 0.04290810599923134,
+        "normalized_mae": 0.3665450434516484,
+        "is_sufficient": false
+      },
+      {
+        "n_samples": 5,
+        "correlation": 0.3378297984600067,
+        "normalized_mae": 0.31563428199055626,
+        "is_sufficient": false
+      },
+      {
+        "n_samples": 6,
+        "correlation": 0.13300253450870514,
+        "normalized_mae": 0.3623372106963377,
+        "is_sufficient": false
+      },
+      {
+        "n_samples": 8,
+        "correlation": -0.031546592712402344,
+        "normalized_mae": 0.3883754591392831,
+        "is_sufficient": false
+      },
+      {
+        "n_samples": 10,
+        "correlation": 0.07476130872964859,
+        "normalized_mae": 0.3383645132461326,
+        "is_sufficient": false
+      },
+      {
+        "n_samples": 12,
+        "correlation": 0.12277409434318542,
+        "normalized_mae": 0.3377986449312705,
+        "is_sufficient": false
+      },
+      {
+        "n_samples": 15,
+        "correlation": 0.5513929724693298,
+        "normalized_mae": 0.24271376169458023,
+        "is_sufficient": false
+      },
+      {
+        "n_samples": 20,
+        "correlation": 0.5372013449668884,
+        "normalized_mae": 0.26474891033683184,
+        "is_sufficient": false
+      },
+      {
+        "n_samples": 25,
+        "correlation": 0.8538038730621338,
+        "normalized_mae": 0.15976813731028403,
+        "is_sufficient": false
+      },
+      {
+        "n_samples": 30,
+        "correlation": 0.8066759705543518,
+        "normalized_mae": 0.17879106424352798,
+        "is_sufficient": false
+      },
+      {
+        "n_samples": 40,
+        "correlation": 0.9334428906440735,
+        "normalized_mae": 0.0992149892025313,
+        "is_sufficient": false
+      },
+      {
+        "n_samples": 50,
+        "correlation": 0.9386637210845947,
+        "normalized_mae": 0.08572616348011323,
+        "is_sufficient": false
+      },
+      {
+        "n_samples": 60,
+        "correlation": 0.9748079180717468,
+        "normalized_mae": 0.05992611151944687,
+        "is_sufficient": true
+      },
+      {
+        "n_samples": 80,
+        "correlation": 0.9768845438957214,
+        "normalized_mae": 0.05652710508159855,
+        "is_sufficient": true
+      }
+    ],
+    "min_sufficient_samples": 60,
+    "max_correlation": 0.9768845438957214
+  },
+  "gaussian": {
+    "function": "gaussian",
+    "total_points": 100,
+    "results": [
+      {
+        "n_samples": 2,
+        "correlation": 0.027078166604042053,
+        "normalized_mae": 0.07101337775686134,
+        "is_sufficient": false
+      },
+      {
+        "n_samples": 3,
+        "correlation": 0.26778146624565125,
+        "normalized_mae": 0.27813570222326256,
+        "is_sufficient": false
+      },
+      {
+        "n_samples": 4,
+        "correlation": 0.060877054929733276,
+        "normalized_mae": 0.36626131412283675,
+        "is_sufficient": false
+      },
+      {
+        "n_samples": 5,
+        "correlation": 0.6467724442481995,
+        "normalized_mae": 0.22597173496905157,
+        "is_sufficient": false
+      },
+      {
+        "n_samples": 6,
+        "correlation": 0.5263195633888245,
+        "normalized_mae": 0.26576615366608186,
+        "is_sufficient": false
+      },
+      {
+        "n_samples": 8,
+        "correlation": 0.6892933249473572,
+        "normalized_mae": 0.24690071910424116,
+        "is_sufficient": false
+      },
+      {
+        "n_samples": 10,
+        "correlation": 0.7233521342277527,
+        "normalized_mae": 0.21239820481112207,
+        "is_sufficient": false
+      },
+      {
+        "n_samples": 12,
+        "correlation": 0.854586124420166,
+        "normalized_mae": 0.15331606514221513,
+        "is_sufficient": false
+      },
+      {
+        "n_samples": 15,
+        "correlation": 0.7429483532905579,
+        "normalized_mae": 0.18053439012147132,
+        "is_sufficient": false
+      },
+      {
+        "n_samples": 20,
+        "correlation": 0.916515052318573,
+        "normalized_mae": 0.10433744467134404,
+        "is_sufficient": false
+      },
+      {
+        "n_samples": 25,
+        "correlation": 0.9742006659507751,
+        "normalized_mae": 0.06573975748916779,
+        "is_sufficient": true
+      },
+      {
+        "n_samples": 30,
+        "correlation": 0.9836459159851074,
+        "normalized_mae": 0.05502818334856138,
+        "is_sufficient": true
+      },
+      {
+        "n_samples": 40,
+        "correlation": 0.9866231083869934,
+        "normalized_mae": 0.043333734498107325,
+        "is_sufficient": true
+      },
+      {
+        "n_samples": 50,
+        "correlation": 0.9929032921791077,
+        "normalized_mae": 0.03027215073205054,
+        "is_sufficient": true
+      },
+      {
+        "n_samples": 60,
+        "correlation": 0.9954301714897156,
+        "normalized_mae": 0.027091974864243962,
+        "is_sufficient": true
+      },
+      {
+        "n_samples": 80,
+        "correlation": 0.9987605214118958,
+        "normalized_mae": 0.014199356981905054,
+        "is_sufficient": true
+      }
+    ],
+    "min_sufficient_samples": 25,
+    "max_correlation": 0.9987605214118958
+  },
+  "step": {
+    "function": "step",
+    "total_points": 100,
+    "results": [
+      {
+        "n_samples": 2,
+        "correlation": 0.2451779544353485,
+        "normalized_mae": 0.3470254704423023,
+        "is_sufficient": false
+      },
+      {
+        "n_samples": 3,
+        "correlation": 0.9112824201583862,
+        "normalized_mae": 0.061142727121231116,
+        "is_sufficient": false
+      },
+      {
+        "n_samples": 4,
+        "correlation": 0.36514735221862793,
+        "normalized_mae": 0.22255804912215207,
+        "is_sufficient": false
+      },
+      {
+        "n_samples": 5,
+        "correlation": 0.6659414768218994,
+        "normalized_mae": 0.2933835655914787,
+        "is_sufficient": false
+      },
+      {
+        "n_samples": 6,
+        "correlation": 0.8327817320823669,
+        "normalized_mae": 0.28693964790460563,
+        "is_sufficient": false
+      },
+      {
+        "n_samples": 8,
+        "correlation": 0.851209819316864,
+        "normalized_mae": 0.17646700464052456,
+        "is_sufficient": false
+      },
+      {
+        "n_samples": 10,
+        "correlation": 0.893099308013916,
+        "normalized_mae": 0.15605520052621455,
+        "is_sufficient": false
+      },
+      {
+        "n_samples": 12,
+        "correlation": 0.8795132637023926,
+        "normalized_mae": 0.21855291754004788,
+        "is_sufficient": false
+      },
+      {
+        "n_samples": 15,
+        "correlation": 0.8790146708488464,
+        "normalized_mae": 0.11138271180667969,
+        "is_sufficient": false
+      },
+      {
+        "n_samples": 20,
+        "correlation": 0.9272660613059998,
+        "normalized_mae": 0.06764805745982365,
+        "is_sufficient": false
+      },
+      {
+        "n_samples": 25,
+        "correlation": 0.924137532711029,
+        "normalized_mae": 0.06826165498580107,
+        "is_sufficient": false
+      },
+      {
+        "n_samples": 30,
+        "correlation": 0.9513466954231262,
+        "normalized_mae": 0.04139447419177451,
+        "is_sufficient": true
+      },
+      {
+        "n_samples": 40,
+        "correlation": 0.9601585268974304,
+        "normalized_mae": 0.034035544502126175,
+        "is_sufficient": true
+      },
+      {
+        "n_samples": 50,
+        "correlation": 0.958107054233551,
+        "normalized_mae": 0.034450994459991585,
+        "is_sufficient": true
+      },
+      {
+        "n_samples": 60,
+        "correlation": 0.9809064269065857,
+        "normalized_mae": 0.024251573166127676,
+        "is_sufficient": true
+      },
+      {
+        "n_samples": 80,
+        "correlation": 0.985093891620636,
+        "normalized_mae": 0.015552845938444066,
+        "is_sufficient": true
+      }
+    ],
+    "min_sufficient_samples": 30,
+    "max_correlation": 0.985093891620636
+  }
+}

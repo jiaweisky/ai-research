@@ -1,0 +1,212 @@
+{
+  "Poly+None": {
+    "quadratic": {
+      "samples": 3,
+      "mse": 0.031415346544235945
+    },
+    "sine": {
+      "samples": null,
+      "mse": null
+    },
+    "cubic": {
+      "samples": 8,
+      "mse": 0.006511661844948928
+    },
+    "sigmoid": {
+      "samples": 12,
+      "mse": 0.005237100102628271
+    },
+    "cosine+trend": {
+      "samples": 3,
+      "mse": 0.02034852250168721
+    },
+    "gaussian": {
+      "samples": 3,
+      "mse": 0.045894681165615715
+    },
+    "exponential": {
+      "samples": 5,
+      "mse": 0.04558339777092139
+    }
+  },
+  "Poly+Sparse": {
+    "quadratic": {
+      "samples": 5,
+      "mse": 0.01039517018944025
+    },
+    "sine": {
+      "samples": null,
+      "mse": null
+    },
+    "cubic": {
+      "samples": 15,
+      "mse": 0.026422302859524887
+    },
+    "sigmoid": {
+      "samples": 8,
+      "mse": 0.04807255541284879
+    },
+    "cosine+trend": {
+      "samples": 3,
+      "mse": 0.03198196366429329
+    },
+    "gaussian": {
+      "samples": 5,
+      "mse": 0.0426839254796505
+    },
+    "exponential": {
+      "samples": 8,
+      "mse": 0.03557571272055308
+    }
+  },
+  "Poly+LowFreq": {
+    "quadratic": {
+      "samples": 5,
+      "mse": 0.015912711930771668
+    },
+    "sine": {
+      "samples": null,
+      "mse": null
+    },
+    "cubic": {
+      "samples": 20,
+      "mse": 0.03789576360334953
+    },
+    "sigmoid": {
+      "samples": 8,
+      "mse": 0.014137095616509518
+    },
+    "cosine+trend": {
+      "samples": null,
+      "mse": null
+    },
+    "gaussian": {
+      "samples": 8,
+      "mse": 0.04765062965452671
+    },
+    "exponential": {
+      "samples": 8,
+      "mse": 0.029347208755401272
+    }
+  },
+  "Fourier+None": {
+    "quadratic": {
+      "samples": 8,
+      "mse": 0.01939280899629618
+    },
+    "sine": {
+      "samples": 3,
+      "mse": 0.004405452530287827
+    },
+    "cubic": {
+      "samples": 3,
+      "mse": 0.02524190458158652
+    },
+    "sigmoid": {
+      "samples": 12,
+      "mse": 0.01666329304377238
+    },
+    "cosine+trend": {
+      "samples": 3,
+      "mse": 0.006760620017303154
+    },
+    "gaussian": {
+      "samples": 8,
+      "mse": 0.024977742073436577
+    },
+    "exponential": {
+      "samples": 12,
+      "mse": 0.007881964401652416
+    }
+  },
+  "Fourier+Sparse": {
+    "quadratic": {
+      "samples": 8,
+      "mse": 0.028163612199326355
+    },
+    "sine": {
+      "samples": 3,
+      "mse": 0.036306867065529026
+    },
+    "cubic": {
+      "samples": 15,
+      "mse": 0.020190463711818058
+    },
+    "sigmoid": {
+      "samples": 12,
+      "mse": 0.04267976557215055
+    },
+    "cosine+trend": {
+      "samples": 3,
+      "mse": 0.027922317230453093
+    },
+    "gaussian": {
+      "samples": 8,
+      "mse": 0.01228900026762858
+    },
+    "exponential": {
+      "samples": 8,
+      "mse": 0.014562036221226057
+    }
+  },
+  "Fourier+LowFreq": {
+    "quadratic": {
+      "samples": 12,
+      "mse": 0.03458252254252633
+    },
+    "sine": {
+      "samples": 8,
+      "mse": 0.0018778327503241599
+    },
+    "cubic": {
+      "samples": 20,
+      "mse": 0.009293229784816504
+    },
+    "sigmoid": {
+      "samples": 8,
+      "mse": 0.03151190374046564
+    },
+    "cosine+trend": {
+      "samples": 5,
+      "mse": 0.043736230581998825
+    },
+    "gaussian": {
+      "samples": 8,
+      "mse": 0.0014103775435311643
+    },
+    "exponential": {
+      "samples": 8,
+      "mse": 0.011769664046975473
+    }
+  },
+  "Mixed+Sparse": {
+    "quadratic": {
+      "samples": 3,
+      "mse": 0.010092990046056608
+    },
+    "sine": {
+      "samples": 3,
+      "mse": 0.004176409323311721
+    },
+    "cubic": {
+      "samples": 3,
+      "mse": 0.007441666908562183
+    },
+    "sigmoid": {
+      "samples": 3,
+      "mse": 0.01993598747261179
+    },
+    "cosine+trend": {
+      "samples": 15,
+      "mse": 0.013151353845993677
+    },
+    "gaussian": {
+      "samples": 3,
+      "mse": 0.007970911916345358
+    },
+    "exponential": {
+      "samples": 3,
+      "mse": 0.008569427533075213
+    }
+  }
+}
